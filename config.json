@@ -1,0 +1,14 @@
+{
+  "api_key": "AIzaSyA7bJHABZraBSxhtPBP3ePhDPLSSW0QJeU",
+  "hotkey": "f11",
+  "save_screenshot": false,
+  "serveur_actif": "Draconiros",
+  "serveurs": [
+    "Mikhal",
+    "Draconiros"
+  ],
+  "buy_server": "Mikhal",
+  "sell_server": "Draconiros",
+  "taxe_hdv": 0.02,
+  "model_gemini": "gemini-1.5-flash"
+}
